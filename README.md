@@ -1,6 +1,6 @@
-# AXI4-Full UVM Verification
+# AXI4-UVM Verification
 
-A UVM testbench for an AXI4-Full memory-mapped slave, written from scratch in
+A UVM testbench for an AXI4 memory-mapped slave, written from scratch in
 SystemVerilog. The environment drives constrained-random and directed AXI
 traffic, reconstructs every burst with a passive monitor, and checks the read
 data against an independent golden model. It closes 100% functional coverage and
@@ -14,7 +14,7 @@ same tests, so the suite also works as a regression guard.
 
 ## Design under test
 
-The DUT is `axi_ram`, an AXI4-Full RAM slave from Alex Forencich's
+The DUT is `axi_ram`, an AXI4 RAM slave from Alex Forencich's
 [verilog-axi](https://github.com/alexforencich/verilog-axi) library (5 channels:
 AW, W, B, AR, R). Default configuration is 32-bit data, 16-bit address, 8-bit ID.
 It uses one FSM for the write path and one for the read path.
